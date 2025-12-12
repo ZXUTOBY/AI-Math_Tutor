@@ -1,0 +1,11 @@
+{
+  "id": "5543",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "八年级",
+  "question": "函数 $y=\\frac{\\sqrt{1-x}}{x}$ 的自变量 $x$ 的取值范围是 $(\\quad)$.",
+  "options": "A. $x \\leq 1$ 且 $x \\neq 0$\nB. $x>1$ 且 $x \\neq 0$\nC. $x \\neq 0$\nD. $x<1$ 且 $x \\neq 0$",
+  "subject": "代数",
+  "analysis": "根据题意得: $\\left\\{\\begin{array}{l}1-x \\geq 0 \\\\ x \\neq 0\\end{array}\\right.$\n\n解得: $x \\leq 1$ 且 $x \\neq 0$.\n\n故选 $A$."
+}

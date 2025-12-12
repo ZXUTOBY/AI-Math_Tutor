@@ -1,0 +1,11 @@
+{
+  "id": "23935",
+  "image": "[]",
+  "answer": "D",
+  "solution": "null",
+  "level": "七年级",
+  "question": "已知 $m+n=2, m n=-2$. 则 $(1+m)(1+n)$ 的值为 $(\\quad)$\n",
+  "options": "A. 6\nB. -2\nC. 0\nD. 1\n",
+  "subject": "代数",
+  "analysis": "【答案】 $D$\n\n【解析】\n\n【分析】\n\n此题考查了多项式乘多项式, 熟练掌握运算法则是解本题的关键.\n\n先根据多项式乘以多项式运算法则把 $(1+m)(1+n)$ 化简, 再把 $m+n=2, m n=-2$ 整体代入化简的结果即可得问题的答案.\n\n【解答】\n\n解: $\\because(1+m)(1+n)$\n\n$$\n=1+n+m+m n\n$$\n\n$=1+(m+n)+m n$,\n\n又 $\\because m+n=2, m n=-2$,\n\n$\\therefore$ 原式 $=1+2+(-2)=1$."
+}

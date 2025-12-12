@@ -1,0 +1,11 @@
+{
+  "id": "14607",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "高一",
+  "question": "集合 $\\left\\{x \\in \\mathbf{N}^{*} \\mid x-3<2\\right\\}$ 的另一种表示法是( )",
+  "options": "A. $\\{0,1,2,3,4\\}$\nB. $\\{1,2,3,4\\}$\nC. $\\{0,1,2,3,4,5\\}$\nD. $\\{1,2,3,4,5\\}$",
+  "subject": "代数",
+  "analysis": "$\\because x-3<2, x \\in \\mathbf{N}^{*}, \\therefore x<5, x \\in \\mathbf{N}^{*}$,\n\n$\\therefore x=1,2,3,4$. 故选 $\\mathrm{B}$."
+}

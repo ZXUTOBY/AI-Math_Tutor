@@ -1,0 +1,11 @@
+{
+  "id": "19821",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "高二",
+  "question": "数列 $\\left\\{a_{n}\\right\\}$ 的通项公式是 $a_{n}=(-1)^{n}(3 n-2)$, 则 $a_{1}+a_{2}+\\cdots+a_{20}=(\\quad)$",
+  "options": "A. 30\nB. 29\nC. -30\nD. -29",
+  "subject": "算术",
+  "analysis": "由题意可 知 $a_{1}+a_{2}=-1+4=3 ， a_{3}+a_{4}=-7+10=3 ， a_{5}+a_{6}=-13+16=3 ， \\ldots$, $\\mathrm{a}_{19}+\\mathrm{a}_{20}=-55+58=3$, 所以 $a_{1}+a_{2}+\\ldots+a_{20}=10 \\times 3=30$, 选 A."
+}

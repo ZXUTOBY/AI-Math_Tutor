@@ -1,0 +1,11 @@
+{
+  "id": "2180",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "七年级",
+  "question": "若多项式 $x^{2}-2 \\mathrm{kxy}-3 y^{2}+\\frac{1}{2} \\mathrm{xy}-x-100$ 中不含 $x y$ 项, 则 $k$ 取 ( )",
+  "options": "A. 1\nB. -1\nC. $\\frac{1}{4}$\nD. 0",
+  "subject": "代数",
+  "analysis": "析】\n\n## 【分析】\n\n根据多项式 $x^{2}-2 k x y-3 y^{2}+\\frac{1}{2} x y-x-100$ 中不含 $x y$ 项, 得出 $x y$ 项的系数和为 0 , 进而求出即可.此题主要考查了多项式相关定义, 得出 $x y$ 项的系数和为 0 是解题关键.\n\n## 【解答】\n\n解: $\\because x^{2}-2 k x y-3 y^{2}+\\frac{1}{2} x y-x-100$ 中不含 $x y$ 项,\n\n$\\therefore-2 k+\\frac{1}{2}=0$,\n\n$\\therefore k=\\frac{1}{4}$.\n\n故选 $C$."
+}

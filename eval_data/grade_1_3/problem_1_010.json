@@ -1,0 +1,11 @@
+{
+  "id": "23318",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "一年级",
+  "question": "一共要做 14 朵, 已经做了, 还要做( ) 朵。\n",
+  "options": "A、 7\nB、 8\nC、 9\n",
+  "subject": "算术",
+  "analysis": "解A; 一共要做 14 朵花, 已经坐了 7 朵, 还剩 $14-7=7$ 朵。"
+}

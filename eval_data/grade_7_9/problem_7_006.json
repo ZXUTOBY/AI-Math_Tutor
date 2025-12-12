@@ -1,0 +1,11 @@
+{
+  "id": "23516",
+  "image": "[]",
+  "answer": "D",
+  "solution": "null",
+  "level": "七年级",
+  "question": "下列说法中正确的是 ( )\n\n",
+  "options": "A. 二元一次方程 $3 x-2 y=5$ 的解为有限个\n\nB. 方程 $3 x+2 y=7$ 的自然数解有无数对\n\nC. 方程组 $\\left\\{\\begin{array}{l}x-y=0, \\\\ x+y=0\\end{array}\\right.$ 的解为 0\n\nD. 方程组中各个方程的公共解叫做这个方程组的解\n\n",
+  "subject": "代数",
+  "analysis": "【答案】 $D$\n\n【解析】解: $A$.错误, 二元一次方程 $3 x-2 y=5$ 的解为无限个;\n\nB.错误, 方程 $3 x+2 y=7$ 的解 $x, y$ 为自然数的只有 1 对;\n\nC. 错误, 方程组 $\\left\\{\\begin{array}{l}x-y=0 \\\\ x+y=0\\end{array}\\right.$ 的解为 $\\left\\{\\begin{array}{l}x=0 \\\\ y=0\\end{array}\\right.$;\n\nD.正确.\n\n故选 $D$."
+}

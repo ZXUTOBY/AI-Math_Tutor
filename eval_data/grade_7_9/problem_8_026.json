@@ -1,0 +1,11 @@
+{
+  "id": "5460",
+  "image": "[]",
+  "answer": "D",
+  "solution": "null",
+  "level": "八年级",
+  "question": "方程 $x^{2}=-x$ 的解是 $(\\quad)$",
+  "options": "A. 1\nB. -1\nC. 1 或 0\nD. -1 或 0",
+  "subject": "代数",
+  "analysis": "解: 方程 $x^{2}=-x$,\n\n移项, $x^{2}+x=0$,\n\n提公因式, $x(x+1)=0$,\n\n得, $x=0, x+1=0$,\n\n解得, $x_{1}=0, x_{2}=-1$"
+}

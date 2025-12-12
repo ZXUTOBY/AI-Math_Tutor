@@ -1,0 +1,11 @@
+{
+  "id": "14628",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "高一",
+  "question": "已知函数 $f(x)$ 在 $(-\\infty,+\\infty)$ 上是增函数, 若 $a, b \\in \\mathbf{R}$ 且 $a+b>0$, 则有 $(\\quad)$.",
+  "options": "A. $f(a)+f(b)>-f(a)-f(b)$\nB. $f(a)+f(b)<-f(a)-f(b)$\nC. $f(a)+f(b)>f(-a)+f(-b)$\nD. $f(a)+f(b)<f(-a)+f(-b)$",
+  "subject": "代数",
+  "analysis": "点拨: $\\because a+b>0, \\therefore a>-b, b>-a$. 由函数的单调性可知, $f(a)>f(-b), f(b)>f(-a)$,两式相加得选项 C 正确."
+}

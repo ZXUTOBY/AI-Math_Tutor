@@ -1,0 +1,11 @@
+{
+  "id": "17560",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "高二",
+  "question": "$\\cos (x+2 y)+2 \\sin (x+y) \\sin y$ 可化简为( A )",
+  "options": "A. $\\cos x$\nB. $\\sin x$\nC. $\\cos (x+y)$\nD. $\\cos (x-y)$",
+  "subject": "算术",
+  "analysis": "[解析] 原式 $=\\cos [(x+y)+y]+2 \\sin (x+y) \\sin y=\\cos (x+y) \\cos y-\\sin (x+y) \\cdot \\sin +2 \\sin (x+y) \\sin y=\\cos (x+$ $y) \\cos y+\\sin (x+y) \\sin y=\\cos x$."
+}

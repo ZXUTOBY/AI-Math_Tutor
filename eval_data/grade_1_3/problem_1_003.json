@@ -1,0 +1,11 @@
+{
+  "id": "23243",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "一年级",
+  "question": "邮递员叔叔车上有 14 份报纸, 已经送了 6 份, 还有（）份要送。\n",
+  "options": "A、 9\nB、 8\nC、 7\n",
+  "subject": "算术",
+  "analysis": "解B; 14-6=8 份"
+}

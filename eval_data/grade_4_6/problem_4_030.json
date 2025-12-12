@@ -1,0 +1,11 @@
+{
+  "id": "28439",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "四年级",
+  "question": "$29 \\times 50$ 比 $160 \\times 29$ 的积少（）。\n",
+  "options": "A. 3190\nB. 10\nC. 29\n",
+  "subject": "算术",
+  "analysis": "解A\n\n【分析】用 $160 \\times 29$ 的积减去 $29 \\times 50$ 的积即可, 列出综合算式为： $160 \\times 29-29 \\times 50$, 发现两个算式都有相同因数 29，因此可采用乘法分配律计算。\n\n【详解】 $160 \\times 29-29 \\times 50$\n\n$=(160-50) \\times 29$\n\n$=110 \\times 29$\n\n$=3190$\n\n故答案为: $\\mathrm{A}$\n\n【点睛】熟练掌握乘法分配律的特点是解答此题的关键。"
+}

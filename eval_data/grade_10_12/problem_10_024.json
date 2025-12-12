@@ -1,0 +1,11 @@
+{
+  "id": "14743",
+  "image": "[]",
+  "answer": "D",
+  "solution": "null",
+  "level": "高一",
+  "question": "函数 $y=(\\sqrt{3}-1)^{x}$ 在 $\\mathbf{R}$ 上是 $(\\quad)$",
+  "options": "A. 增函数\nB. 奇函数\nC. 偶函数\nD. 减函数",
+  "subject": "代数",
+  "analysis": "由于 $0<\\sqrt{3}-1<1$, 所以函数 $y=(\\sqrt{3}-1)^{\\mathrm{x}}$ 在 $\\mathbf{R}$ 上是减函数, $f(-1)=(\\sqrt{3}-1)^{-1}=\\frac{\\sqrt{3}+1}{2}$, $f(1)=\\sqrt{3}-1$, 则 $f(-1) \\neq f(1)$, 且 $f(-1) \\neq-f(1)$, 所以函数 $y=(\\sqrt{3}-1)^{x}$ 不具有奇偶性."
+}

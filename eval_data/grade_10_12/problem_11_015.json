@@ -1,0 +1,11 @@
+{
+  "id": "19756",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "高二",
+  "question": "在等差数列 $\\left\\{a_{n}\\right\\}$ 中, 若 $a_{3}+a_{4}+a_{5}+a_{6}+a_{7}=45$, 那么 $a_{5}$ 等于 (",
+  "options": "A. 4\nB. 5\nC. 9\nD. 18",
+  "subject": "算术",
+  "analysis": "$: a_{3}+a_{4}+a_{5}+a_{6}+a_{7}=45, \\therefore 5 a_{5}=45$, 那么 $a_{5}=9$. 故选:C."
+}

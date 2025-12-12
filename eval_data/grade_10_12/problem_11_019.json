@@ -1,0 +1,11 @@
+{
+  "id": "18656",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "高二",
+  "question": "不等式 $(x-1) \\sqrt{x+2} \\geqslant 0$ 的解集是 (",
+  "options": "A. $\\{x \\mid x>1\\}$\nB. $\\{x \\mid x \\geqslant 1\\}$\nC. $\\{x \\mid x \\geqslant 1$ 或 $x=-2\\}$\nD. $\\{x \\mid x \\leqslant-2$ 或 $x=1\\}$",
+  "subject": "代数",
+  "analysis": "解析 当 $x=-2$ 时, $0 \\geqslant 0$ 成立. 当 $x>-2$ 时, 原不等式变为 $x-1 \\geqslant 0$, 即 $x \\geqslant 1$.\n\n$\\therefore$ 不等式的解集为 $\\{x \\mid x \\geqslant 1$ 或 $x=-2\\}$."
+}

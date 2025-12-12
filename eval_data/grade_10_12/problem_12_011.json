@@ -1,0 +1,11 @@
+{
+  "id": "21844",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "高三",
+  "question": "函数 $f(x)=\\frac{x^{4}}{4}-\\frac{x^{3}}{3}$ 的极值点为 $(\\quad)$",
+  "options": "A. 0\nB. 1\nC. 0 或 1\nD. -1",
+  "subject": "代数",
+  "analysis": "答案: B\n\n【解析】 $\\mathrm{f}^{\\prime}(x)=x^{3}-x^{2}=x^{2}(x-1)$,\n\n函数 $f(x)=\\frac{x^{4}}{4}-\\frac{x^{3}}{3}$ 在 $(1,+\\infty)$ 上是增函数, 在 $(-\\infty, 1)$ 上是减函数,\n所以 $\\mathrm{x}=1$ 是函数的极小值点,\n\n故答案为: B\n\n【分析】首先对函数求导, 判断函数的单调性区间, 从而求得函数的极值点, 得到结果."
+}

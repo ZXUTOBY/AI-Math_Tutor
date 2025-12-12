@@ -1,0 +1,11 @@
+{
+  "id": "23245",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "一年级",
+  "question": "淘气有 9 支铅笔, 笑笑有 5 只铅笔, 淘气和笑笑一共有（）支。\n",
+  "options": "A、 15\nB、 14\nC、13\n",
+  "subject": "算术",
+  "analysis": "解$B ; 9+5=14$ 支"
+}

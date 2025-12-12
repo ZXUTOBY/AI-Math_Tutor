@@ -1,0 +1,11 @@
+{
+  "id": "21994",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "高三",
+  "question": "已知 $\\mathrm{a}$ 是实数, $\\frac{a+i}{1-i}$ 是实数, 则 $\\cos \\frac{a \\pi}{3}$ 的值为 ( )",
+  "options": "A. $\\frac{1}{2}$\nB. $-\\frac{1}{2}$\nC. 0\nD. $\\frac{\\sqrt{3}}{2}$\n\n![](https://cdn.mathpix.com/cropped/2024_04_19_7d21164174703021068bg-",
+  "subject": "算术",
+  "analysis": "答案: A\n\n【解析】【解析】$\\because \\frac{a+i}{1-i}=\\frac{(a+i)(1+i)}{(1-i)(1+i)}=\\frac{a-1}{2}+\\frac{a+1}{2} i_{\\text {是实数, }}$\n\n$\\therefore \\frac{a+1}{2}=0$, 即 $a=-1$.\n$\\therefore \\cos \\frac{a \\pi}{3}=\\cos \\left(-\\frac{\\pi}{3}\\right)=\\frac{1}{2}$.\n\n故答案为: A.\n\n【分析】利用复数代数形式的乘除运算化简, 由虚部为 0 求得 $a$ 值, 代入 $\\cos \\frac{a \\pi}{3}$ 得答案."
+}

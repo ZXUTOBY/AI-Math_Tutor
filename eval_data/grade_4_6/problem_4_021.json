@@ -1,0 +1,11 @@
+{
+  "id": "28158",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "四年级",
+  "question": "“小马虎”把 $40 \\times(\\triangle+50)$ 算成了 $40 \\times \\triangle+50$, 与正确答案相差（）。\n",
+  "options": "A. 0\nB. 1950\nC. 10\nD. 2000\n",
+  "subject": "算术",
+  "analysis": "解$\\mathrm{B}$\n\n【分析】先把 $40 \\times(\\triangle+50)$ 用乘法分配律化简; 然后再与 $40 \\times \\triangle+50$ 比较即可。\n\n【详解】 $40 \\times(\\triangle+50)$\n\n$=40 \\times \\triangle+40 \\times 50$\n\n$=40 \\times \\triangle+2000$\n\n$40 \\times \\triangle+2000-(40 \\times \\triangle+50)$\n\n$=40 \\times \\triangle+2000-40 \\times \\triangle-50$\n\n$=2000-50$\n\n$=1950$\n\n故答案为: B\n\n【点睛】此题考查的目的是理解掌握乘法分配律的意义，解答本题先观察这两个算式的区别在什么地方, 再对其中的一个变形, 变成相接近的形式, 进而求解。"
+}

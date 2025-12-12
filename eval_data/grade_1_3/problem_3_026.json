@@ -1,0 +1,11 @@
+{
+  "id": "8778",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "三年级",
+  "question": "$18 \\times 50=(\\quad)$",
+  "options": "A. 9\nB. 90\nC. 900\nD. 800",
+  "subject": "算术",
+  "analysis": "$\\mathrm{C}$\n\n【分析】先口算出 $18 \\times 5$ 的得数, 计算时注意进位情况, 然后在积的末尾添上一个 0 就是原算式的得数.\n\n【详解】 $18 \\times 5=90$, 所以 $18 \\times 50=900$\n\n故答案为 $\\mathrm{C}$"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2373",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "七年级",
+  "question": "已知 $a+b=\\frac{2}{3}, a+c=1$, 则代数式 $(b-c)^{2}-3(c-b)+(a+c)$ 的值是 . ( )",
+  "options": "A. $-\\frac{2}{3}$\nB. 0\nC. $\\frac{1}{9}$\nD. 2",
+  "subject": "代数",
+  "analysis": "\n\n## 【分析】\n\n考查了代数式求值, 此题关键是求出 $b-c$ 的值, 然后利用代入法求解.\n\n观察可得未知数的值没有明确给出, 而是隐含在题设中, 同时我们能够看出只要知道 $b-c$ 的值就不难求出代数式的值, 所以关键是求出 $b-c$ 的值.\n\n## 【解答】\n\n解: $\\because a+b=\\frac{2}{3}, a+c=1$\n\n$\\therefore b=\\frac{2}{3}-a ; c=1-a$,\n\n$$\n\\therefore b-c=\\frac{2}{3}-a-1+a=-\\frac{1}{3}\n$$\n\n$\\therefore$ 代入所求代数式得\n\n$$\n\\begin{aligned}\n& (b-c)^{2}-3(c-b)+(a+c) \\\\\n& =\\left(-\\frac{1}{3}\\right)^{2}-3 \\times \\frac{1}{3}+1\n\\end{aligned}\n$$\n\n$=\\frac{1}{9}$.\n\n故选: $C$."
+}

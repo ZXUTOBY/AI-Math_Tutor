@@ -1,0 +1,11 @@
+{
+  "id": "2922",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "七年级",
+  "question": "$t^{2}-1$ 与 $t^{2}-3 t+2$ 的公因式是 $(\\quad)$",
+  "options": "A. $t-1$\nB. $t+1$\nC. $t-2$\nD. $t^{2}-1$",
+  "subject": "代数",
+  "analysis": "$t^{2}-1=(t-1)(t+1)$,\n\n$t^{2}-3 t+2=(t-2)(t-1)$\n\n$\\therefore t^{2}-1$ 与 $t^{2}-3 t+2$ 的公因式是 $t-1$.\n\n故选 $A$."
+}

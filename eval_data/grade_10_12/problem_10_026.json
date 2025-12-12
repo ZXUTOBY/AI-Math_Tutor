@@ -1,0 +1,11 @@
+{
+  "id": "14862",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "高一",
+  "question": "$f(x)$ 是 $\\mathbf{R}$ 上的偶函数, 当 $x \\geqslant 0$ 时, $f(x)$ 是增函数, 则 $f(-\\pi), f(3), f(-5)$ 的大小关系是 $(\\quad)$.",
+  "options": "A. $f(3)<f(-\\pi)<f(-5)$\nB. $f(-\\pi)<f(-5)<f(3)$\nC. $f(3)<f(-5)<f(-\\pi)$\nD. $f(-5)<f(-\\pi)<f(3)$",
+  "subject": "代数",
+  "analysis": "$\\because f(-\\pi)=f(\\pi), f(-5)=f(5)$, 且当 $x \\geqslant 0$ 时, $f(x)$ 是增函数, $\\therefore f(3)<f(-\\pi)<f(-5)$."
+}

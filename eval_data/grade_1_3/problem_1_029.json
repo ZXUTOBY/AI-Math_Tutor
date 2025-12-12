@@ -1,0 +1,11 @@
+{
+  "id": "23223",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "一年级",
+  "question": "苹果有 11 个, 梨子比苹果少 6 个, 梨子有（）个。\n",
+  "options": "A、 4\nB、 5\nC、6\n",
+  "subject": "算术",
+  "analysis": "解$\\mathrm{B} ; 11-6=5$ 个"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "23249",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "一年级",
+  "question": "语文小组有 9 个人, 数学小组有 14 个人。语文小组比数学小组少了（）个人。\n",
+  "options": "A、 5\nB、 6\nC、 7\n",
+  "subject": "算术",
+  "analysis": "解$A ; 14-9=5$ 个"
+}

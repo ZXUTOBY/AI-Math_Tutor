@@ -1,0 +1,11 @@
+{
+  "id": "2265",
+  "image": "[]",
+  "answer": "A",
+  "solution": "null",
+  "level": "七年级",
+  "question": "下列比较大小正确的是 ( ）",
+  "options": "A. $-\\frac{5}{6}<-\\frac{4}{5}$\nB. $-(-21)<+(-21)$\nC. $-\\left|-10 \\frac{1}{2}\\right|>8 \\frac{2}{3}$\nD. $-\\left|-7 \\frac{2}{3}\\right|=-\\left(-7 \\frac{2}{3}\\right)$",
+  "subject": "算术",
+  "analysis": "解：因为 $\\left|-\\frac{5}{6}\\right|>\\left|-\\frac{4}{5}\\right|,-\\frac{5}{6}$ 和 $-\\frac{4}{5}$ 同为负数, 所以 $-\\frac{5}{6}<-\\frac{4}{5}$, 故 A 正确;\n\n因为 $-(-21)=21,+(-21)=-21$, 所以 $-(-21)>+(-21)$, 故 $B$ 错误;\n\n因为 $-\\left|-10 \\frac{1}{2}\\right|=-10 \\frac{1}{2}$, 是负数, $8 \\frac{2}{3}$ 是正数, 所以 $-\\left|-10 \\frac{1}{2}\\right|<8 \\frac{2}{3}$, 故 $C$ 错误;\n\n因为 $-\\left|-7 \\frac{2}{3}\\right|=-7 \\frac{2}{3},-\\left(-7 \\frac{2}{3}\\right)=7 \\frac{2}{3}$, 所以 $-\\left|-7 \\frac{2}{3}\\right| \\neq-\\left(-7 \\frac{2}{3}\\right)$, 故 $D$ 错误.\n\n故选 $A$."
+}

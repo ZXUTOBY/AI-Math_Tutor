@@ -1,0 +1,11 @@
+{
+  "id": "23521",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "七年级",
+  "question": "我国古代数学名著《孙子算经》中记载了一道题, 大意是: 100 匹马恰好拉了 100 片瓦, 已知3匹小马能拉1片瓦, 1匹大马能拉 3 片瓦, 求小马, 大马各有多少匹. 若设小马有 $x$ 匹, 大马有 $y$ 匹, 则下列方程组中正确的是 ( )\n",
+  "options": "A. $\\left\\{\\begin{array}{l}x+y=100 \\\\ y=3 x\\end{array}\\right.$\nB. $\\left\\{\\begin{array}{l}x+y=100 \\\\ x=3 y\\end{array}\\right.$\nC. $\\left\\{\\begin{array}{l}x+y=100 \\\\ \\frac{1}{3} x+3 y=100\\end{array}\\right.$\nD. $\\left\\{\\begin{array}{l}x+y=100 \\\\ \\frac{1}{3} y+3 x=100\\end{array}\\right.$\n",
+  "subject": "算术",
+  "analysis": "【答案】 $C$\n\n【解析】解: 根据题意可得: $\\left\\{\\begin{array}{l}x+y=100 \\\\ \\frac{x}{3}+3 y=100\\end{array}\\right.$,\n\n故选: $C$.\n\n根据 “3匹小马能拉 1 片瓦, 1 匹大马能拉 3 片瓦”, 即可得出关于 $x, y$ 的二元一次方程组, 此题得解.\n\n本题考查了由实际问题抽象出二元一次方程组, 找准等量关系, 正确列出二元一次方程组是解题的关键."
+}

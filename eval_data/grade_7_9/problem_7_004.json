@@ -1,0 +1,11 @@
+{
+  "id": "23694",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "七年级",
+  "question": "分式 $\\frac{x+a}{3 x-1}$ 中, 当 $x=-a$ 时, 下列结论正确的是（）\n",
+  "options": "A. 分式的值为零\nB. 分式无意义\nC. 若 $a \\neq-\\frac{1}{3}$ 时, 分式的值为零\nD. 若 $a \\neq \\frac{1}{3}$ 时, 分式的值为零\n",
+  "subject": "代数",
+  "analysis": "【答案】 $C$\n\n【解析】略"
+}

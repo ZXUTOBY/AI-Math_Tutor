@@ -1,0 +1,11 @@
+{
+  "id": "23251",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "一年级",
+  "question": "过年了, 爸爸妈妈去买水果, 爸爸买了 20 个苹果, 妈妈买了 8 个桃子，苹果比桃子多了（）个。\n",
+  "options": "A、 11\nB、 12\nC、13\n",
+  "subject": "算术",
+  "analysis": "解$B ; \\quad 20-8=12$ 个"
+}

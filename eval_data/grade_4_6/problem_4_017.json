@@ -1,0 +1,11 @@
+{
+  "id": "27794",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "四年级",
+  "question": "下列算式中, 得数最小的是 ( )\n",
+  "options": "A. $300 \\div(3+2 \\times 6)$\nB. $300 \\div 3+2 \\times 6$\nC. $300 \\div[(3+2) \\times 6]$\nD. $(300 \\div 3+2) \\times 6$\n",
+  "subject": "算术",
+  "analysis": "解C\n\n【解析】根据整数四则混合运算的顺序计算出结果再进行比较大小即可.\n\n【详解】 $300 \\div(3+2 \\times 6)$\n\n$=300 \\div(3+12)$\n\n$=300 \\div 15$\n$=20$\n\n$300 \\div 3+2 \\times 6$\n\n$=100+12$\n\n$=112$\n\n$300 \\div[(3+2) \\times 6]$\n\n$=300 \\div[5 \\times 6]$\n\n$=300 \\div 30$\n\n$=10$\n\n$(300 \\div 3+2) \\times 6$\n\n$=(100+2) \\times 6$\n\n$=102 \\times 6$\n\n$=612$\n\n$10<20<112<612$\n\n所以得数最小的是 $300 \\div[(3+2) \\times 6]$\n\n故选: C.\n\n【点评】整数混合运算的关键是搞清运算顺序，正确按运算顺序计算即可."
+}

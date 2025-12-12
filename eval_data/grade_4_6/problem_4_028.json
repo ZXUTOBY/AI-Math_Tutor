@@ -1,0 +1,11 @@
+{
+  "id": "13738",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "四年级",
+  "question": "下面各数中，算式 $2 \\square 3 \\times \\square 7$ 的积可能是（）。",
+  "options": "A. 921\nB. 5483\nC. 11571\nD. 30351",
+  "subject": "算术",
+  "analysis": "答案:$\\mathrm{C}$\n\n【分析】计算出 $2 \\square 3 \\times \\square 7$ 的最大值和最小值, 以及积的末尾是 1 即可判断出积可能是哪个数。\n\n【详解】 $203 \\times 17=3451$\n$293 \\times 97=28421$\n\n$3451<2 \\square 3 \\times \\square 7<28421$, 并且积末尾是 1 , 符合条件只有 11571 。\n\n故答案为:\n\n【点睛】熟练掌握整数乘法的计算方法是解答本题的关键。"
+}

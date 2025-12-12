@@ -1,0 +1,11 @@
+{
+  "id": "16614",
+  "image": "[]",
+  "answer": "D",
+  "solution": "null",
+  "level": "高一",
+  "question": "下面程序的算法功能是: 判断任意输人的数 $\\mathrm{x}$ 是不是正数, 若是, 则输出它的平方值;若不是, 则输出它的相反数.\n\n| INPUT \" $x=\\prime ;$ |  |\n| :--- | :--- |\n| IF $x$ |  |\n| $y=-x$ |  |\n| ELSE |  |\n| $y=x * x$ |  |\n| END IF |  |\n| PRINT \" $y=\" ; y$ |  |\n| END |  |\n\n6. 阅读下面的程序:\n\n$\\mathrm{a}=3$\nIF $\\mathrm{a}<=3$. THEN\n$\\quad$ PRINT 3\nEND IF\n\n| IF $\\mathrm{a}<=4$ | THEN |  |\n| :--- | :--- | :--- |\n| PRINT |  | 4 |\n| END | IF |  |\n| IF $\\mathrm{a}<=5$ | THEN |  |\n|  | PRINT 5 |  |\n| END | IF |  |\n| IF | $\\mathrm{a}<=6$ | THEN |\n| PRINT |  |  |\n| END | IF |  |\n| END |  |  |\n\n程序运行的结果是 ( )",
+  "options": "A. 3\nB. 34\nC. 345\nD. 3456",
+  "subject": "算术",
+  "analysis": "B. D 条件成立时, 执行 $\\mathrm{y}=-\\mathrm{x}$; 条件不成立时, 执行 $\\mathrm{y}=\\mathrm{x} * \\mathrm{x}$. 由程序白算法功能,知条件应为 $\\mathrm{x}<=0$, 故选 D.\n\n答案: D"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "23492",
+  "image": "[]",
+  "answer": "C",
+  "solution": "null",
+  "level": "七年级",
+  "question": " 方程组 $\\left\\{\\begin{array}{l}a_{1} x+b_{1} y=c_{1} \\\\ a_{2} x+b_{2} y=c_{2}\\end{array}\\right.$ 的解为 $\\left\\{\\begin{array}{l}x=4 \\\\ y=6\\end{array}\\right.$, 则方程组 $\\left\\{\\begin{array}{l}4 a_{1} x+3 b_{1} y=5 c_{1} \\\\ 4 a_{2} x+3 b_{2} y=5 c_{2}\\end{array}\\right.$ 的解为 $(\\quad)$\n",
+  "options": "A. $\\left\\{\\begin{array}{l}x=4 \\\\ y=6\\end{array}\\right.$\nB. $\\left\\{\\begin{array}{l}x=5 \\\\ y=6\\end{array}\\right.$\nC. $\\left\\{\\begin{array}{l}x=5 \\\\ y=10\\end{array}\\right.$\nD. $\\left\\{\\begin{array}{l}x=10 \\\\ y=15\\end{array}\\right.$\n",
+  "subject": "代数",
+  "analysis": "【答案】C\n\n【解析】\n\n【分析】\n\n本题考查二元一次方程组, 解题的关键是灵活运用所学知识解决问题, 属于中考常考题型. 根据方程组解的定义即可判断; 把第二个方程组的两个方程的两边都除以 5 , 即可得到一个关于 $x, y$ 的方程组, 即可求解.\n\n【解答】\n\n解: $\\because$ 方程组 $\\left\\{\\begin{array}{l}a_{1} x+b_{1} y=c_{1} \\\\ a_{2} x+b_{2} y=c_{2}\\end{array}\\right.$ 的解为 $\\left\\{\\begin{array}{l}x=4 \\\\ y=6\\end{array}\\right.$,\n\n$\\therefore$ 将第二个方程组的两个方程的两边都除以 5 , 可得 $\\left\\{\\begin{array}{l}\\frac{4}{5} x=4 \\\\ \\frac{3}{5} y=6\\end{array}\\right.$\n\n$$\n\\therefore\\left\\{\\begin{array}{l}\nx=5 \\\\\ny=10\n\\end{array}\\right.\n$$\n\n故选 $C$."
+}

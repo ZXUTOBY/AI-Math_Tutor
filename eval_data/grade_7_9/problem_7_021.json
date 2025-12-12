@@ -1,0 +1,11 @@
+{
+  "id": "23562",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "七年级",
+  "question": "下列计算错误的是 ( )\n",
+  "options": "A. $(x+a)(x+b)=x^{2}+(a+b) x+a b$\nB. $(x+a)(x-b)=x^{2}+(a-b) x+a b$\nC. $(x-a)(x+b)=x^{2}-(a-b) x-a b$\nD. $(x-a)(x-b)=x^{2}-(a+b) x+a b$\n",
+  "subject": "代数",
+  "analysis": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n本题主要考查多项式乘多项式，掌握多项式乘多项式的法则是解答此题的关键.\n\n根据多项式乘多项式的法则计算即可.\n\n【解答】\n\n解: A. $(x+a)(x+b)=x^{2}+a x+b x+a b=x^{2}+(a+b) x+a b$, 故 A 正确;\n\nB. $(x+a)(x-b)=x^{2}+a x-b x-a b=x^{2}+(a-b) x-a b$, 故 B 错误.\n\nC. $(x-a)(x+b)=x^{2}-a x+b x-a b=x^{2}-(a-b) x-a b$, 故 C 正确;\n\nD. $(x-a)(x-b)=x^{2}-a x-b x+a b=x^{2}-(a+b) x+a b$, 故 $D$ 正确.\n\n故选 $B$."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1836",
+  "image": "[]",
+  "answer": "B",
+  "solution": "null",
+  "level": "七年级",
+  "question": "下列各数中, 绝对值最小的数是 ( )",
+  "options": "A. -5\nB. $\\frac{1}{2}$\nC. -1\nD. $\\sqrt{2}$",
+  "subject": "算术",
+  "analysis": "析】解: $\\because|-5|=5,\\left|\\frac{1}{2}\\right|=\\frac{1}{2},|-1|=1,|\\sqrt{2}|=\\sqrt{2}$,\n\n$\\therefore$ 绝对值最小的数是 $\\frac{1}{2}$.\n\n故选: $B$.\n\n根据绝对值的意义, 计算出各选项的绝对值, 然后再比较大小即可.\n\n本题考查的是绝对值的计算, 熟知绝对值的性质是解答此题的关键."
+}
